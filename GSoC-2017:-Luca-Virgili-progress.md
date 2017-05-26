@@ -1,6 +1,7 @@
 [**25/05/2017**] I have created new case for including tables which were not understanded before. I have introduced new types of data structure:
 1. Tables that have headers and data cell in the same row. (ex. https://it.wikipedia.org/wiki/I_Griffin#Staff_del_doppiaggio_italiano)
-2. Tables where headers have the same structure of data cell (ex. https://it.wikipedia.org/wiki/Isiah_Thomas#Statistiche)
+2. Tables where headers have the same structure of data cell (ex. https://it.wikipedia.org/wiki/Isiah_Thomas#Statistiche).
+
 I think that I can stop improving the html parser. Now I will work on creating a general mapping rules.
 
 [**19/05/2017**] In wikipedia pages, we can search for a resource using all accented characters that our keyboard can provide. In my code it's important to delete all these characters, because they can carry us to a lot of errors. So I have added a new function that deletes all accented characters of the resource that the script is analyzing.
