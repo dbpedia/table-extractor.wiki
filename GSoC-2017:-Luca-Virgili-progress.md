@@ -7,6 +7,29 @@
 
 # Project Progress
 
+[**03/06/2017**] I'm studying how the html parser works on the different templates that are in wikipedia pages. Below there are analysis' results on the DBpedia property: wikiPageUsesTemplate. (I tested only on it.dbpedia.org because dbpedia.org no longer shows up this property).
+
+|Template       |   Frequency  |       E2     |     E3        |
+| ------------- | ------------- | ------------- |------------- |
+| Portale       |    1072.748|         4            |  0|
+|InterProgetto      |    412.243|          3 |      10|
+|S                   |    318.220|         0 |     1|
+|Bio                  |   287.249|       2 |      3|
+|Divisione_amministrativa|177.184|        2 |     1 |  
+|En                      |   110.610|     2 |      10 |
+|F                       | 103.196|      1 |      2|
+|Sportivo                |  102.650|       3 |      15|
+
+|Legend|
+|------|
+|Frequency: times that the template is used in a wikipedia page|
+|E2: error due to script that didn't find table's headers.|
+|E3: error due to script that didn't succeed to extract data from table's cells|
+
+**Note1:** a single wikipedia page can contain one or more templates. (There are pages that have seven templates)
+
+**Note2:** Template stand for the set of rules for defining a structure (like tables or lists) in a wikipedia page.
+
 [**31/05/2017**] Today I met Marco Fossati for explaining tasks that I have previously done and for talking about some ideas for implementing mapping rules. We also discussed about tables' templates. I'm going to evaluate all wikipedia table's templeate for estimating which types of schema are frequently used. I'm also thinking that JSONpedia is not useful in this project, so I will assess to eliminate it from the table extractor.
 
 [**25/05/2017**] I have created new case for including tables which were not understanded before. I have introduced new types of data structure:
