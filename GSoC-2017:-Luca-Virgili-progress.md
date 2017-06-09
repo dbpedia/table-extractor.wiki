@@ -7,7 +7,7 @@
 
 # Project Progress
 
-[**07/06/2017**] I met my mentor and we decided how to implement the heart of my project: general mapping rules. I'll update soon this blog with all news about the idea's develop.
+[**07/06/2017**] I met my mentor and we decided how to implement the heart of my project: general mapping rules. I'll update soon this blog with all news about the idea's development.
 
 [**03/06/2017**] I'm studying how the html parser works on the different templates that are in wikipedia pages. Below there are analysis' results on the DBpedia property: wikiPageUsesTemplate. (I tested only on it.dbpedia.org because dbpedia.org no longer shows up this property).
 
