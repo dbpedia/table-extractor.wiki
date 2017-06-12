@@ -5,7 +5,16 @@
 * Co-mentor: Domenico Potena
 * Proposal: [DBpedia proposal: The table extractor](https://drive.google.com/open?id=0B92XbSdg77jAMlVFbFJZbzVMaUU)
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
+
 # Project Progress
+
+[**12/06/2017**] I developed a function in order to search if exists a property that has the same name of a table header. It can be useful for easily filling in the file settings produced by `pyDomainExplorer`.
+
+[**11/06/2017**] `pyDomainExplorer` will be the first script that the user has to launch. I have to adapt the script of last year for working together with mine.
+
+[**10/06/2017**] I have started to develop the idea previously mentioned. I want to produce an output file that is organized by sections and each section has its own header. This can be a useful organization that can help the user to easily map all tables in a particular domain.
+
+[**09/06/2017**] That's the heart of my project: I will develop a script called `pyDomainExplorer` that will analyze the domain (DBpedia ontology class) and it will print out a configuration file where the user can specify the relation between a table header and a ontology property. 
 
 [**07/06/2017**] I met my mentor and we decided how to implement the heart of my project: general mapping rules. I'll update soon this blog with all news about the idea's development.
 
