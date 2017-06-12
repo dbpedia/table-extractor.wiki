@@ -4,7 +4,7 @@
 * Mentor: Emanuele Storti
 * Co-mentor: Domenico Potena
 * Proposal: [DBpedia proposal: The table extractor](https://drive.google.com/open?id=0B92XbSdg77jAMlVFbFJZbzVMaUU)
-
+* DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 # Project Progress
 
 [**07/06/2017**] I met my mentor and we decided how to implement the heart of my project: general mapping rules. I'll update soon this blog with all news about the idea's development.
