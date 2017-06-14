@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**14/06/2017**] I made changes in some aspects of last year's project. I deleted the JSONpedia support, because it's not useful in this work. Many times I reported JSONpedia's limits, for example it can always find all tables that are in wikipedia pages. Furthermore, it doesn't give any information on how tables are built, so it's impossible to reconstruct a table without knowing rows or columns number.
+
 [**13/06/2017**] Now the script `pyTableExtractor` can read settings produced by `pyDomainExplorer`. In this way a user can easily modify the mapping rules. Tomorrow I will work for getting these scripts independent from languages.
 
 [**12/06/2017**] I developed a function in order to search if exists a property that has the same name of a table header. It can be useful for easily filling in the file settings produced by `pyDomainExplorer`.
