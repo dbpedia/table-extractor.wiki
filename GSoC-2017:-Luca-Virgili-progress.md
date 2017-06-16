@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**17/06/2017**] Moved `Selector` class to `domain_explorer` package. In this way I create only one time a file .txt that contains all resources required by user. I'm rebuilding whole project for establishing a better structure.
+
 [**16/06/2017**] I'm working on finding automatically the right dbpedia ontology property for a particular header. Now I implemented a function that search if exists a `dbo` with a label (written in the language specified by user) named like the header. I'll evaluate with my mentor if I should add Google Translate to this project to simplify this property research.
 
 [**15/06/2017**] I'm trying to build a way to create a language independent script. It works on english, french, italian and german, but it doesn't want to work in spanish dbpedia, I don't have any idea why.
