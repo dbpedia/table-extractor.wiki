@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**16/06/2017**] I'm working on finding automatically the right dbpedia ontology property for a particular header. Now I implemented a function that search if exists a `dbo` with a label (written in the language specified by user) named like the header. I'll evaluate with my mentor if I should add Google Translate to this project to simplify this property research.
+
 [**15/06/2017**] I'm trying to build a way to create a language independent script. It works on english, french, italian and german, but it doesn't want to work in spanish dbpedia, I don't have any idea why.
 
 [**14/06/2017**] I made changes in some aspects of last year's project. I deleted the JSONpedia support, because it's not useful in this work. Many times I reported JSONpedia's limits, for example it can always find all tables that are in wikipedia pages. Furthermore, it doesn't give any information on how tables are built, so it's impossible to reconstruct a table without knowing rows or columns number.
