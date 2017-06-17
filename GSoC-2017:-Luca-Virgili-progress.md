@@ -8,6 +8,7 @@
 
 # Project Progress
 [**17/06/2017**] Moved `Selector` class to `domain_explorer` package. In this way I create only one time a file .txt that contains all resources required by user. I'm rebuilding whole project for establishing a better structure. 
+
 **Update**: I have discovered that resources on es.dbpedia aren't built really well: basketball player as Kobe Bryant or soccer player as Cristiano Ronaldo doesn't have defined `rdf:type`. This is the reason why my script didn't work on es.dbpedia.
 
 [**16/06/2017**] I'm working on finding automatically the right dbpedia ontology property for a particular header. Now I implemented a function that search if exists a `dbo` with a label (written in the language specified by user) named like the header. I'll evaluate with my mentor if I should add Google Translate to this project to simplify this property research.
