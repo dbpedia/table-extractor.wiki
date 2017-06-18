@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**18/06/2017**] Added the first support for analyzing greek dbpedia. Tomorrow I'll evaluate progress project with my mentors and we will decide which feature is missing.
+
 [**17/06/2017**] Moved `Selector` class to `domain_explorer` package. In this way I create only one time a file .txt that contains all resources required by user. I'm rebuilding whole project for establishing a better structure. 
 
 **Update**: I have discovered that resources on es.dbpedia aren't built really well: basketball player as Kobe Bryant or soccer player as Cristiano Ronaldo doesn't have defined `rdf:type`. This is the reason why my script didn't work on es.dbpedia.
