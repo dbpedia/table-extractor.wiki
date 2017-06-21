@@ -7,6 +7,10 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**20/06/2017**] Today and tomorrow I will prepare code for first evaluation. I will add comments and I will also review script's structure in order to make a simple and readable project.
+
+[**19/06/2017**] I met my mentor today and we decided some new details to add into my project. However, he said that we are in the right direction for building good scripts.
+
 [**18/06/2017**] Added the first support for analyzing greek dbpedia. Tomorrow I'll evaluate progress project with my mentors and we will decide which steps will be the next. 
 
 [**17/06/2017**] Moved `Selector` class to `domain_explorer` package. In this way I create only one time a file .txt that contains all resources required by user. I'm rebuilding whole project for establishing a better structure. 
