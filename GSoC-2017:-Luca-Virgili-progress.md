@@ -7,6 +7,12 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**23/06/2017**] I'm working on a way to obtain dbpedia ontology property that match with a table's header. User will have a little help to fill the file settings.
+
+[**22/06/2017**] Previously I said that I will evaluate if it's convenient to add a translator to my project. I discovered some libraries that can link python with Google Translate, but you have to pay for this service, so I won't add this feature.
+
+[**21/06/2017**] Review code, created new class that has purpose to print in output the file settings.
+
 [**20/06/2017**] Today and tomorrow I will prepare code for first evaluation. I will add comments and I will also review script's structure in order to make a simple and readable project.
 
 [**19/06/2017**] I met my mentor today and we decided some new details to add into my project. However, he said that we are in the right direction for building good scripts.
