@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**24/06/2017**] Review code. I changed and deleted some functions of last year's project, in order to get a clear work. Furthermore, I reorganized my scripts so that code's lines will be easier to read and to understand. During the day I will also add comments to functions and variables.
+
 [**23/06/2017**] I'm working on a way to obtain dbpedia ontology property that match with a table's header. User will have a little help to fill the file settings.
 
 [**22/06/2017**] Previously I said that I will evaluate if it's convenient to add a translator to my project. I discovered some libraries that can link python with Google Translate, but you have to pay for this service, so I won't add this feature.
