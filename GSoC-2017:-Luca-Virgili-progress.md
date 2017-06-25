@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**25/06/2017**] Today I edited method that prints `domain_settings.py` in order to add more comments for helping user. Furthermore I added a function that check if user has edited research parameters of `domain_settings.py` (like `chapter` or `topic`) in a wrong way. `pyTableExtractor` won't start if it recognize this error type.
+
 [**24/06/2017**] Review code. I changed and deleted some functions of last year's project, in order to get a clear work. Furthermore, I reorganized my scripts so that code's lines will be easier to read and to understand. During the day I will also add comments to functions and variables.
 
 [**23/06/2017**] I'm working on a way to obtain dbpedia ontology property that match with a table's header. User will have a little help to fill the file settings.
