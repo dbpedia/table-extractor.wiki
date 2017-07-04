@@ -7,6 +7,22 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**04/07/2017**] 
+I try to make association between header's table and dbpedia ontology as general as possible.
+
+**WORKFLOW MAPPER**
+
+**Input:** table, table's section, resource's uri that I'm analyzing.
+
+First of all, I need to link resource's uri to all table's row. 
+
+For each table's row, RDF triples will be: `<resource's uri> <sectionProperty> <rowTableProperty + count>`
+
+Then for each table's cell, I will produce a RDF triple like this:
+`<rowTableProperty + count> <table's cell property> <table's cell value>`
+
+(I remember you that you can fill `sectionProperty`, `rowTableProperty` and `cell's property` in `domain_settings.py` for each table)
+
 [**03/07/2017**] I have started to study how Simone Papalini create RDF triples. I think that I will change all functions of `Mapper.py`, because I saw that this class has methods linked to only one domain while I want to make this feature as general as possible.
 
 [**26/06/2017**] In these days, before first evaluation, I'm working on how to improve the research of a particular ontology property. There are a lot of properties in dbpedia, and it's so difficult to create a good way to find the right "element". In my point of view I have three different types of data category: `property`,`ontology` and `resource`. I discussed with my mentors that I don't have to choose `property` type for this purpose, but I should only use `ontology` elements. Now I'm undecided if I should consider `resource` elements, I don't know if I t could be used for an header's table. I will discuss this doubt with my mentors.
