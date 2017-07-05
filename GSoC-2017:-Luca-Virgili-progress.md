@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**05-06/07/2017**] Started to create RDF dataset. I have to add a lot of checks on data, in order to print correct triples. I will also meet my mentors next week to establish a set of rules for this dataset.
+
 [**04/07/2017**] 
 I try to make association between header's table and dbpedia ontology as general as possible.
 
