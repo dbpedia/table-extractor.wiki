@@ -7,7 +7,9 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
-[**12/07/2017**] I have adapted log functions in order to show to user all relevant actions of `pyDomainExplorer` and `pyTableExplorer`
+[**13/07/2017**] I added new type of wikitable that will be analyzed. Before my review, `pyTableExtractor` worked on two different wiki's table classes: `wikitable` and `wikitable sortable`. Now this script also works on `wikitable sortable collapsible`.
+
+[**12/07/2017**] I have adapted log functions in order to show to user all relevant actions of `pyDomainExplorer` and `pyTableExplorer`.
 
 [**11/07/2017**] I met my mentor and we discussed about dataset organization. The meeting can be summarized in these points:
 * In the configuration file, user has to add only `ontology` property. I have only to check if user's input is in dbpedia.
@@ -18,7 +20,7 @@
 [**05-06/07/2017**] Started to create RDF dataset. I have to add a lot of checks on data, in order to print correct triples. I will also meet my mentors next week to establish a set of rules for this dataset.
 
 [**04/07/2017**] 
-I try to make association between header's table and dbpedia ontology as general as possible.
+I'm trying to make association between header's table and dbpedia ontology as general as possible.
 
 **WORKFLOW MAPPER**
 
