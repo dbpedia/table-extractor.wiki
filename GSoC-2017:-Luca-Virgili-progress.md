@@ -16,6 +16,7 @@
 * Table's structure can be built in two different ways, we decided to contact Marco Fossati so that knowing something more about dbpedia organization.
 * Resources found by `pyDomainExplorer` are locally defined (Eg. if I find Kobe_Bryant as resource while analyzing BasketballPlayer in italian language, the related uri will be `<http://it.dbpedia.org/resource/Kobe_Bryant`), while ontology's properties are defined only in `dbpedia.org`.
 
+[**07-10/07/2017**] I created basing structure of project: now it can analyze wiki tables and can produce related RDF dataset. Next weeks, until second evaluation I have to define a lot of details: if user can write resource or only ontology properties in configuration file, how to represent table in dbpedia organization and how to adapt all scripts to work with different languages (I think that I won't consider languages as greek or russian, because there are many problems related to unlike alphabets).
 
 [**05-06/07/2017**] Started to create RDF dataset. I have to add a lot of checks on data, in order to print correct triples. I will also meet my mentors next week to establish a set of rules for this dataset.
 
