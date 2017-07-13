@@ -7,6 +7,14 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**12/07/2017**] I have adapted log functions in order to show to user all relevant actions of `pyDomainExplorer` and `pyTableExplorer`
+
+[**11/07/2017**] I met my mentor and we discussed about dataset organization. The meeting can be summarized in these points:
+* In the configuration file, user has to add only `ontology` property. I have only to check if user's input is in dbpedia.
+* Table's structure can be built in two different ways, we decided to contact Marco Fossati so that knowing something more about dbpedia organization.
+* Resources found by `pyDomainExplorer` are locally defined (Eg. if I find Kobe_Bryant as resource while analyzing BasketballPlayer in italian language, the related uri will be `<http://it.dbpedia.org/resource/Kobe_Bryant`), while ontology's properties are defined only in `dbpedia.org`.
+
+
 [**05-06/07/2017**] Started to create RDF dataset. I have to add a lot of checks on data, in order to print correct triples. I will also meet my mentors next week to establish a set of rules for this dataset.
 
 [**04/07/2017**] 
