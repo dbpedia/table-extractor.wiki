@@ -7,12 +7,12 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
-[**13/07/2017**] I added new type of wikitable that will be analyzed. Before my review, `pyTableExtractor` worked on two different wiki's table classes: `wikitable` and `wikitable sortable`. Now this script also works on `wikitable sortable collapsible`.
+[**13/07/2017**] I added new type of wikitable that can be analyzed. Before my review, `pyTableExtractor` worked on two different wiki's table classes: `wikitable` and `wikitable sortable`. Now this script also works on `wikitable sortable collapsible`.
 
 [**12/07/2017**] I have adapted log functions in order to show to user all relevant actions of `pyDomainExplorer` and `pyTableExplorer`.
 
 [**11/07/2017**] I met my mentor and we discussed about dataset organization. The meeting can be summarized in these points:
-* In the configuration file, user has to add only `ontology` property. I have only to check if user's input is in dbpedia.
+* In the configuration file, user has to add only `ontology` properties. I have only to check if user's input is in dbpedia.
 * Table's structure can be built in two different ways, we decided to contact Marco Fossati so that knowing something more about dbpedia organization.
 * Resources found by `pyDomainExplorer` are locally defined (Eg. if I find Kobe_Bryant as resource while analyzing BasketballPlayer in italian language, the related uri will be `<http://it.dbpedia.org/resource/Kobe_Bryant`), while ontology's properties are defined only in `dbpedia.org`.
 
