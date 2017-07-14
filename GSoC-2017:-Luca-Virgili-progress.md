@@ -7,6 +7,9 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**14/07/2017**] Today I worked on a little aspect: in many tables, the last row represents a summary of all column. (Eg. in domains like soccer or basket, many times we can see that last row is "Career" that contains sums or mean for each column's values). I built a method that can find and delete this type of row.
+Then I added `blank node` in RDF triples. If user doesn't write anything to represent a table's row, I will add a `blank node` (that will contains section's property and a progressive number) in respective RDF triple.
+
 [**13/07/2017**] I added new type of wikitable that can be analyzed. Before my review, `pyTableExtractor` worked on two different wiki's table classes: `wikitable` and `wikitable sortable`. Now this script also works on `wikitable sortable collapsible`.
 
 [**12/07/2017**] I have adapted log functions in order to show to user all relevant actions of `pyDomainExplorer` and `pyTableExplorer`.
