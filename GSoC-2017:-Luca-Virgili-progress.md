@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**17/07/2017**] Changed SPARQL query in order to find an ontology property. The previous one had a little problem. I also added an association between table's header and section so that you can specify unlike ontology properties to same header that are in different sections.
+
 [**14/07/2017**] Today I worked on a little aspect: in many tables, the last row represents a summary of all column. (Eg. in domains like soccer or basket, many times we can see that last row is "Career" that contains sums or mean for each column's values). I built a method that can find and delete this type of row.
 
 Furthermore I added `blank node` in RDF triples. If user doesn't write anything to represent a table's row, I will add a `blank node` (that will contains section's property and a sequential number) in respective RDF triple.
