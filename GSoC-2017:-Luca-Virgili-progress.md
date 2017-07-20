@@ -7,10 +7,32 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**20/07/2017**] These are days before second evaluation, so I will add comments to my code and I will make several tests for different languages and domains.
+
+[**19/07/2017**] In `pyTableExtractor` I added effective metrics so that you can have a better view on how script worked.
+These metrics will be printed out in Log file. Here is a little example:
+
+```
+Total # resources analyzed: 1
+Total # tables found : 5
+Total # tables analyzed : 5
+Total # of rows extracted: 37
+Total # of data cells extracted : 404
+Total # of exceptions extracting data : 0
+Total # of 'header not resolved' errors : 0
+Total # of 'no headers' errors : 0
+Total # of 'no mapping rule' errors : 0
+Total # of table's rows triples serialized : 33
+Total # of table's cells triples serialized : 404
+Total # of triples serialized : 437
+Percentage of mapping effectiveness  : 100.00
+```
+Of course the effectiveness of my project consists on how many properties the user define in settings file.
+
 [**18/07/2017**] I asked some questions to Marco Fossati in order to solve doubts about DBpedia organization. Now, my project will work in this way:
 * Table's rows are defined as resources.
 * User has only to write the ontology property that will connect the resource (Eg. Kobe Bryant) with tables (Eg. Playoff matches).
-* User has to write even ontology properties of all table's header (I can help user in this task by searching in the actual dictionary, if this header is already defined).
+* User has to write ontology properties of all table's header (I can help user in this task by searching in the actual dictionary, if this header is already defined).
 
 [**17/07/2017**] Changed SPARQL query in order to find an ontology property. The previous one had a little problem. I also added an association between table's header and section so that you can specify unlike ontology properties to same header that are in different sections.
 
