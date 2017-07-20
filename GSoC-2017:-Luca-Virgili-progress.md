@@ -7,6 +7,11 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**18/07/2017**] I asked some questions to Marco Fossati in order to solve doubts about DBpedia organization. Now, my project will work in this way:
+* Table's rows are defined as resources.
+* User has only to write the ontology property that will connect the resource (Eg. Kobe Bryant) with tables (Eg. Playoff matches).
+* User has to write even ontology properties of all table's header (I can help user in this task by searching in the actual dictionary, if this header is already defined).
+
 [**17/07/2017**] Changed SPARQL query in order to find an ontology property. The previous one had a little problem. I also added an association between table's header and section so that you can specify unlike ontology properties to same header that are in different sections.
 
 [**14/07/2017**] Today I worked on a little aspect: in many tables, the last row represents a summary of all column. (Eg. in domains like soccer or basket, many times we can see that last row is "Career" that contains sums or mean for each column's values). I built a method that can find and delete this type of row.
