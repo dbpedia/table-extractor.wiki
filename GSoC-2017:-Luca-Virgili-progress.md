@@ -7,7 +7,7 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
-[**20/07/2017**] These are days before second evaluation, so I will add comments to my code and I will make several tests for different languages and domains.
+[**20/07/2017**] These are days before second evaluation, so I will add comments to my code and I will make several tests for different languages and domains (I also added a vector that contains all available languages so that I can better check user's input).
 
 [**19/07/2017**] In `pyTableExtractor` I added effective metrics so that you can have a better view on how script worked.
 These metrics will be printed out in Log file. Here is a little example:
