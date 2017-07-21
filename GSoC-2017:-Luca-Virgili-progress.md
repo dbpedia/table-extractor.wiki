@@ -7,7 +7,7 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
-[**21/07/2017**] I added comments to all scripts and now I will update the README in order to explain how project works now. Secondly I thought to a different organization of properties dictionary, and I think that I will implement that this evening/tomorrow.
+[**21/07/2017**] I added comments to all scripts and now I will update the `README.md` in order to explain how project works now. Secondly I thought to a different organization of properties dictionary, and I think that I will implement that this evening/tomorrow.
 
 [**20/07/2017**] These are days before second evaluation, so I will add comments to my code and I will make several tests for different languages and domains (I also added a vector that contains all available languages so that I can better check user's input).
 
