@@ -7,6 +7,9 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**22/07/2017**] I'm making a lot of tests on my project. I'm testing it on different languages and topics. In this way, before second evaluation, I will adjust all relevant aspects.
+Note: I found that in dbpedia organization (es, de) some resources don't have defined a properly ontology class. I have found this problem during an analysis over Basketball player domain. As you can see, in resource like http://es.dbpedia.org/page/Kobe_Bryant there isn't ontology property BasketballPlayer. So you can't analyze this domain in es language, unless you make a properly sparql query to get these resources.
+
 [**21/07/2017**] I added comments to all scripts and now I will update the `README.md` in order to explain how project works now. Secondly I thought to a different organization of properties dictionary, and I think that I will implement that this evening/tomorrow.
 
 [**20/07/2017**] These are days before second evaluation, so I will add comments to my code and I will make several tests for different languages and domains (I also added a vector that contains all available languages so that I can better check user's input).
