@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**23/07/2017**] Added some examples of my project launched on english and italian language over Basketball players domain. You can see RDF triples extracted [here](https://github.com/dbpedia/table-extractor/tree/master/Extractions/GSoC%202017%20Results). I also added log files in order to get a complete view of how pyDomainExplorer and pyTableExtractor works.
+
 [**22/07/2017**] I'm making a lot of tests on my project. I'm testing it on different languages and topics. In this way, before second evaluation, I will adjust all relevant aspects.
 Note: I found that in dbpedia organization (es, de) some resources don't have defined a properly ontology class. I have found this problem during an analysis over Basketball player domain. As you can see, in resource like http://es.dbpedia.org/page/Kobe_Bryant there isn't ontology property BasketballPlayer. So you can't analyze this domain in es language, unless you make a properly sparql query to get these resources.
 
