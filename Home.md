@@ -4,5 +4,5 @@ Wikipedia is full of data hidden in tables. The aim of this project is to explor
 
 ## Progress
 If you want to read all steps done in this two years project, take a look to:
- *  [GSoC 2016 progress page](https://github.com/dbpedia/extraction-framework/wiki/GSoC_2016_Progress_Simone "Progress")
  *  [GSoC 2017 progress page](https://github.com/dbpedia/table-extractor/wiki/GSoC-2017:-Luca-Virgili-progress)
+ *  [GSoC 2016 progress page](https://github.com/dbpedia/extraction-framework/wiki/GSoC_2016_Progress_Simone "Progress")
