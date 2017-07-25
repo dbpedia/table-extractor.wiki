@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**25/07/2017**] In production of log file, made by pyTableExtractor, I added new rows that print which ontology properties is used for a particular header. I have also changed part of code, in order to optimize it and to reduce execution's time.
+
 [**23/07/2017**] Added some examples of my project launched on english and italian language over Basketball players domain. You can see RDF triples extracted [here](https://github.com/dbpedia/table-extractor/tree/master/Extractions/GSoC%202017%20Results). I also added log files in order to get a complete view of how pyDomainExplorer and pyTableExtractor works.
 
 [**22/07/2017**] I'm making a lot of tests on my project. I'm testing it on different languages and topics. In this way, before second evaluation, I will adjust all relevant aspects.
