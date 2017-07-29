@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**27/07/2017**] During these evaluation days, I made a lot of tests in order to find bug or errors. Furthermore I'm thinking about a way to recognize tables like this https://en.wikipedia.org/wiki/Kobe_Bryant#NBA_career_statistics . It represents a legend, and it's useless to map or to print in `domain_settings.py`. I'm also working on facilitating user in filling settings file.
+
 [**25/07/2017**] In production of log file, made by pyTableExtractor, I added new rows that print which ontology properties is used for a particular header. I have also changed part of code, in order to optimize it and to reduce execution's time.
 
 [**23/07/2017**] Added some examples of my project launched on english and italian language over Basketball players domain. You can see RDF triples extracted [here](https://github.com/dbpedia/table-extractor/tree/master/Extractions/GSoC%202017%20Results). I also added log files in order to get a complete view of how pyDomainExplorer and pyTableExtractor works.
