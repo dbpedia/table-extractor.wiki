@@ -7,6 +7,16 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**30/07/2017**] Previously I told to delete tables that represents legends. This is not so easy because I have to identify unique features that represents this type of tables, otherwise I will delete structures that are meaningful. I established that legend's tables can be only in this way:
+
+|Character | Meaning |
+|----------|---------|
+|     *    |    A    |
+|     &    |    B    |
+
+In a nutshell: tables has to have 2 columns, where first one represents character and second one stands for meaning of that character.
+I will add this "recognize method" in few days.
+
 [**27/07/2017**] During these evaluation days, I made a lot of tests in order to find bug or errors. Furthermore I'm thinking about a way to recognize tables like this https://en.wikipedia.org/wiki/Kobe_Bryant#NBA_career_statistics . It represents a legend, and it's useless to map or to print in `domain_settings.py`. I'm also working on facilitating user in filling settings file.
 
 [**25/07/2017**] In production of log file, made by pyTableExtractor, I added new rows that print which ontology properties is used for a particular header. I have also changed part of code, in order to optimize it and to reduce execution's time.
