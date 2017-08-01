@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**01/08/2017**] I met my mentor and we decided that I don't have to read tables that haven't headers. It simplify my work: table's legend will be deleted automatically in this way. These days I will add more comments and tests my project on different domains.
+
 [**30/07/2017**] Previously I told to delete tables that represents legends. This is not so easy because I have to identify unique features that represents this type of tables, otherwise I will delete structures that are meaningful. I established that legend's tables can be only in this way:
 
 |Character | Meaning |
