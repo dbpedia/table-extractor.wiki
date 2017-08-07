@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**07/08/2017**] During tests I noted some bugs on settings file writing and on report printing in `pyDomainExplorer`. I fixed them and today and tomorrow I will continue testing `pyDomainExplorer` as said previously.
+
 [**05/08/2017**] I will firstly test `pyDomainExplorer` on these languages and domains. Then, I will fix all bugs that I can observe. Secondly, I will test second module `pyTableExtractor` with results previously obtained. Then I will add to github repository dataset obtained.
 Finally I will evaluate with mentor if I have to map an entire domain: in that case I will add properties in dbpedia ontology that I consider opportune and then produce related dataset that will contain all resources for basketball's player domain (english and italian probably).
 
