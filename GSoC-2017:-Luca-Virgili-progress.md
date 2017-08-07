@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**08/08/2017**] I started to edit some wikipedia pages in order to get a well-formed tables. In log file, I found a lot of problems on extracting headers from tables, and most of the times this is due to human errors. Example pages modified by me: [https://en.wikipedia.org/wiki/Charlie_Parker](Charlie_Parker) , [https://en.wikipedia.org/wiki/Bessie_Smith](Bessie_smith).
+
 [**07/08/2017**] During tests I noted some bugs on settings file writing and on report printing in `pyDomainExplorer`. I fixed them and today and tomorrow I will continue testing `pyDomainExplorer` as said previously.
 
 [**05/08/2017**] I will firstly test `pyDomainExplorer` on these languages and domains. Then, I will fix all bugs that I can observe. Secondly, I will test second module `pyTableExtractor` with results previously obtained. Then I will add to github repository dataset obtained.
