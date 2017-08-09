@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**09/08/2017**] I have finished testing `pyDomainExplorer` module. I added progress bar in order to see how script is working over resources. I have also fixed some bugs during resource collection and in Utilities class.
+
 [**08/08/2017**] I started to edit some wikipedia pages in order to get a well-formed tables. In log file, I found a lot of problems on extracting headers from tables, and most of the times this is due to human errors. Example pages modified by me: [https://en.wikipedia.org/wiki/Charlie_Parker](Charlie_Parker) , [https://en.wikipedia.org/wiki/Bessie_Smith](Bessie_smith).
 
 [**07/08/2017**] During tests I noted some bugs on settings file writing and on report printing in `pyDomainExplorer`. I fixed them and today and tomorrow I will continue testing `pyDomainExplorer` as said previously.
