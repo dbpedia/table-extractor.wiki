@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**10/08/2017**] During tests I have fixed some bugs (like in pyDomainExplorer module that didn't find section in mapping rules dictionary) and I have added some feature in order to increase user experience. User now can delete mapping rules from dictionary (he only has to delete what he wants from `domain_settings`). I have also updated README of project. Next days I will add progress bar even in `pyTableExtractor`.
+
 [**09/08/2017**] I have finished testing `pyDomainExplorer` module. I added progress bar in order to see how script is working over resources. I have also fixed some bugs during resource collection and in Utilities class.
 
 [**08/08/2017**] I started to edit some wikipedia pages in order to get a well-formed tables. In log file, I found a lot of problems on extracting headers from tables, and most of the times this is due to human errors. Example pages modified by me: [https://en.wikipedia.org/wiki/Charlie_Parker](Charlie_Parker) , [https://en.wikipedia.org/wiki/Bessie_Smith](Bessie_smith).
