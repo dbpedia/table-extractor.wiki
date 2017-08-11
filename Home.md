@@ -12,8 +12,8 @@ I have built two modules that can be summarized in this way:
 
 ## Future development
 In my opinion there are only two points of project that can be improved:
-* Facilitate user in his work: I have already added comments, progress bars, a search on dbpedia ontology properties, but maybe there are other ways to help user in filling `domain_settings.py` file.
-* Html Table Parser: I think that the actual parser (firstly implemented by Simone, then improved a bit by me) is really performing, but as in all parsers, it can be improved. For example it could filtering tables that are used as legend instead of giving errors (many E2  errors depend on this aspect).
+* **Facilitate user in his work**: I have already added comments, progress bars, a search on dbpedia ontology properties, but maybe there are other ways to help user in filling `domain_settings.py` file.
+* **Html Table Parser**: I think that the actual parser (firstly implemented by Simone, then improved a bit by me) is really performing, but as in all parsers, it can be improved. For example it could filtering tables that are used as legend instead of giving errors (many E2  errors depend on this aspect).
 
 ## Progress
 If you want to read all steps done in this two years project, take a look to:
