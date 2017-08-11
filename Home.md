@@ -2,6 +2,14 @@
 
 Wikipedia is full of data hidden in tables. The aim of this project is to explore the possibilities of exploiting all the data represented with the appearance of tables in Wiki pages, in order to populate the different chapters of DBpedia through new data of interest. The Table Extractor has to be the engine of this data “revolution”: it would achieve the final purpose of extracting the semi structured data from all those tables now scattered in most of the Wiki pages.
 
+## Idea behind table extractor
+As said previously, Wikipedia is full of data hidden in tables, so we need a general software that can run over different domains and languages. That's the target of the project of this year.
+To reach this objective, I need a help from user in order to know all `mapping rules` that are defined in a particular domain.
+(Remember that `mapping rule` stands for an association between a table's header and a dbpedia ontology property).
+I have built two modules that can be summarized in this way:
+* `pyDomainExplorer`: this module has the purpose to surf over resources of domain chosen by user (single resource, dbpedia mapping class or a SPARQL where) and it collect every section and table met during its work. Then it print in output a file (default called `domain_settings.py`) that contains all sections ( that are grouped to simplify user's work) and table's headers. When you open this file you can see that each section has its own dictionary that has to be filled. You can observe that some fields are already full. This means that `pyDomainExplorer` has found that header in `pyTableExtractor` dictionary or there is a dbpedia property that has same name. After you have written mapping rules that you need, you can start `pyTableExtractor` (that doesn't need any parameters).
+* `pyTableExtractor`:
+
 ## Progress
 If you want to read all steps done in this two years project, take a look to:
  *  [GSoC 2017 progress page](https://github.com/dbpedia/table-extractor/wiki/GSoC-2017:-Luca-Virgili-progress)
