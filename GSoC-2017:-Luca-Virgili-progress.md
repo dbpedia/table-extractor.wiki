@@ -7,7 +7,7 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
-[**13/08/2017**] Today I updated another example of dataset created through `table extractor project`. I have analyzed Broadcaster domain (100 resources) in english language. You can see it there [Broadcaster - English](https://github.com/dbpedia/table-extractor/tree/master/Extractions/GSoC%202017%20Results/Broadcaster%20-%20English). I have also made other tests and I fixed some bugs: for example I added a in-depth verification of what user has wrote in `domain_settings.py`, because he can't write punctuation characters (like '_, and more over) in ontology properties.
+[**13/08/2017**] Today I updated another example of dataset created through `table's extractor project`. I have analyzed Broadcaster domain (100 resources) in english language. You can see it here [Broadcaster - English](https://github.com/dbpedia/table-extractor/tree/master/Extractions/GSoC%202017%20Results/Broadcaster%20-%20English). I have also made other tests and I fixed some bugs: for example I added a in-depth verification of what user has wrote in `domain_settings.py`, because he can't write punctuation characters (like '_, and more over) in ontology's properties.
 
 [**12/08/2017**] Added progress bar even in `pyTableExtractor`. I think that it is a useful tool to watch how much work is left. I have also updated README of the project and the home of this wiki. In particular, I have written `Idea behind the project` that can help user to work with my project. Finally I started to make another example of RDF dataset, that will contains 100 resources of Broadcaster class of dbpedia. Tomorrow I will update it to github.
 
