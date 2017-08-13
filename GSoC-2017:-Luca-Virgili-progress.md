@@ -7,7 +7,7 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
-[**12/08/2017**] Added progress bar even in `pyTableExtractor`. I think that it is a useful tool to watch how much work is left. I have also updated README of the project and the home of this wiki. In particular, I have written `Idea behind the project` that can help user to work with my project. Finally I started to make another example of RDF dataset, that will contains 100 resources of Broadcaster class of dbpedia. Today I will update it to github.
+[**12/08/2017**] Added progress bar even in `pyTableExtractor`. I think that it is a useful tool to watch how much work is left. I have also updated README of the project and the home of this wiki. In particular, I have written `Idea behind the project` that can help user to work with my project. Finally I started to make another example of RDF dataset, that will contains 100 resources of Broadcaster class of dbpedia. Tomorrow I will update it to github.
 
 [**10/08/2017**] During tests I have fixed some bugs (like in pyDomainExplorer module that didn't find section in mapping rules dictionary) and I have added some feature in order to increase user experience. User now can delete mapping rules from dictionary (he only has to delete what he wants from `domain_settings`). I have also updated README of project. Next days I will add progress bar even in `pyTableExtractor`.
 
