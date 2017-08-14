@@ -23,7 +23,7 @@
 Finally I will evaluate with mentor if I have to map an entire domain: in that case I will add properties in dbpedia ontology that I consider opportune and then produce related dataset that will contain all resources for basketball's player domain (english and italian probably).
 
 [**03/08/2017**] I'm in the last part of this amazing experience. Now I'm making a lot of tests. I'm focusing on these languages: english, italian, french (I'm giving less importance to spanish and german, because in both there aren't defined some types that is useful in this project, as explained before. You can bypass this obstacle giving a SPARQL query to my project. `w` option). In order to test my work on different domains, I choose four fields: Broadcaster, MilitaryPerson, BasketballPlayer and Person. These options has different type of tables and different data.
-In all cases I will analyze 2000 resources.
+In all cases I will analyze 100 resources.
 
 [**01/08/2017**] I met my mentor and we decided that I don't have to read tables that haven't headers. It simplify my work: table's legend will be deleted automatically in this way. These days I will add more comments and tests my project on different domains.
 
