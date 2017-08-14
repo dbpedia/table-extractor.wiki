@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**14/08/2017**] Fixed some bugs that I found on printing final report. I splitted mapping rules errors in two categories: errors due to sections and due to headers. I made a little optimization on code in order to search easily rules on dictionary. I've also made a review of README.
+
 [**13/08/2017**] Today I updated another example of dataset created through `table's extractor project`. I have analyzed Broadcaster domain (100 resources) in english language. You can see it here [Broadcaster - English](https://github.com/dbpedia/table-extractor/tree/master/Extractions/GSoC%202017%20Results/Broadcaster%20-%20English). I have also made other tests and I fixed some bugs: for example I added a in-depth verification of what user has wrote in `domain_settings.py`, because he can't write punctuation characters (like '_, and more over) in ontology's properties.
 
 [**12/08/2017**] Added progress bar even in `pyTableExtractor`. I think that it is a useful tool to watch how much work is left. I have also updated README of the project and the home of this wiki. In particular, I have written `Idea behind the project` that can help user to work with my project. Finally I started to make another example of RDF dataset, that will contains 100 resources of Broadcaster class of dbpedia. Tomorrow I will update it to github.
@@ -23,7 +25,7 @@
 Finally I will evaluate with mentor if I have to map an entire domain: in that case I will add properties in dbpedia ontology that I consider opportune and then produce related dataset that will contain all resources for basketball's player domain (english and italian probably).
 
 [**03/08/2017**] I'm in the last part of this amazing experience. Now I'm making a lot of tests. I'm focusing on these languages: english, italian, french (I'm giving less importance to spanish and german, because in both there aren't defined some types that is useful in this project, as explained before. You can bypass this obstacle giving a SPARQL query to my project. `w` option). In order to test my work on different domains, I choose four fields: Broadcaster, MilitaryPerson, BasketballPlayer and Person. These options has different type of tables and different data.
-In all cases I will analyze 100 resources.
+In all cases I will analyze 1000 resources.
 
 [**01/08/2017**] I met my mentor and we decided that I don't have to read tables that haven't headers. It simplify my work: table's legend will be deleted automatically in this way. These days I will add more comments and tests my project on different domains.
 
