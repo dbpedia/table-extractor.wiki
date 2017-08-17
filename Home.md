@@ -13,9 +13,41 @@ I have built two modules that can be summarized in this way:
 ## Example of result
 
 ### Basketball domain - English
+#### pyDomainExplorer log file
 
-### Basketball domain - Italian
+```
+REPORT:
+Total # resources analyzed: 100
+Total # tables found : 83
+Total # tables analyzed : 83
+Total # of rows extracted: 534
+Total # of data cells extracted : 5788
+Total # of exceptions extracting data : 0
+Total # of 'header not resolved' errors : 0
+Total # of 'no headers' errors : 9
+```
 
+#### pyTableExtractor log file
+```
+REPORT:
+Total # resources analyzed: 100
+Total # tables found : 83
+Total # tables analyzed : 83
+Total # of rows extracted: 534
+Total # of data cells extracted : 5788
+Total # of exceptions extracting data : 0
+Total # of 'header not resolved' errors : 0
+Total # of 'no headers' errors : 9
+Total # of 'no mapping rule' errors for section : 0
+Total # of 'no mapping rule' errors for headers : 0
+Total # of data cells extracted that needs to be mapped: 5788
+Total # of table's rows triples serialized : 534
+Total # of table's cells triples serialized : 5788
+Total # of triples serialized : 6322
+Percentage of mapping effectiveness  : 1.000
+```
+
+Note that effectiveness of project mostly depends on how many properties are written in `domain_settings.py` file.
 
 ## Future development
 In my opinion there are only two points of project that can be improved:
