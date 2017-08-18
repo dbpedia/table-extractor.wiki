@@ -76,6 +76,10 @@ Percentage of mapping effectiveness  : 1.000
     ns1:threePoints "0.427"^^xsd:float .
 ```
 
+## Table Extractor feature
+
+
+
 ## Future development
 In my opinion there are only two points of project that can be improved:
 * **Facilitate user in his work**: I have already added comments, progress bars, a search on dbpedia ontology properties, but maybe there are other ways to help user in filling `domain_settings.py` file.
