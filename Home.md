@@ -47,7 +47,34 @@ Total # of triples serialized : 6322
 Percentage of mapping effectiveness  : 1.000
 ```
 
-Note that effectiveness of project mostly depends on how many properties are written in `domain_settings.py` file.
+**Note** that effectiveness of project mostly depends on how many properties are written in `domain_settings.py` file.
+
+#### Example of reification
+```
+<http://dbpedia.org/resource/Larry_Bird> ns1:regularSeason <http://dbpedia.org/resource/Larry_Bird__10>,
+        <http://dbpedia.org/resource/Larry_Bird__5>,
+        <http://dbpedia.org/resource/Larry_Bird__6>,
+        <http://dbpedia.org/resource/Larry_Bird__7>,
+        <http://dbpedia.org/resource/Larry_Bird__8>,
+        <http://dbpedia.org/resource/Larry_Bird__9> .
+```
+
+#### Example of RDF triple
+```
+<http://dbpedia.org/resource/Larry_Bird__10> ns1:Year "1984–85"^^xsd:string ;
+    ns1:assistsPerGame "6.6"^^xsd:float ;
+    ns1:blocksPerGame "1.2"^^xsd:float ;
+    ns1:fieldGoal "0.522"^^xsd:float ;
+    ns1:freeThrow "0.882"^^xsd:float ;
+    ns1:gamesPlayed "80.0"^^xsd:float ;
+    ns1:gamesStarted "77.0"^^xsd:float ;
+    ns1:minutesPerGame "39.5*"^^xsd:string ;
+    ns1:pointsPerGame "28.7"^^xsd:float ;
+    ns1:reboundsPerGame "10.5"^^xsd:float ;
+    ns1:stolePerGame "1.6"^^xsd:float ;
+    ns1:team <http://dbpedia.org/resource/Boston> ;
+    ns1:threePoints "0.427"^^xsd:float .
+```
 
 ## Future development
 In my opinion there are only two points of project that can be improved:
