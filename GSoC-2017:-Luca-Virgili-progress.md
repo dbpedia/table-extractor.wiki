@@ -7,6 +7,15 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**18/08/2017**] These days I have spent a lot of time on a method that has to detect if a table's row is a summary of previous ones. Since that tables in wikipedia are very different from each others, my filter maybe can't work well in several domains. For this reason I have added a new option in settings file that allows user to disable this filter.
+However it works in this way: for each row, I calculate sum and mean of previous values in same column. If I find two cells that has this property, I analyze their row. In this row I search if cells has values that change radically compared to previous row. If it goes like this, I will delete that row.
+
+I have added a new voice in log file to warn user about row's cancellation.
+
+I have also added new setting that allow you to don't check if what properties written by user are already in dbpedia or not. (It's called CHECK_USER_INPUT_PROPERTY). In this way you can create whatever dataset you want, then add properties to dbpedia.
+
+(Example of summary row are _Career rows_ in page like [this](https://en.wikipedia.org/wiki/Larry_Bird#NBA_career_statistics).
+
 [**17/08/2017**] Review of method that filter table data. Now I see difference among cells in same column and if this difference is above a certain value (chosen by user in settings file) I will consider that row as a row that sums the previous one.
 
 [**14/08/2017**] Fixed some bugs that I found on printing final report. I splitted mapping rules errors in two categories: errors due to sections and due to headers. I made a little optimization on code in order to search easily rules on dictionary. I've also made a review of README.
