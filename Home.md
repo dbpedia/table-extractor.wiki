@@ -18,6 +18,8 @@ I have built two modules that can be summarized in this way:
 
 * In **domain_settings.py** there are a lot of comments to help user in filling all required fields so that obtain an higher effectiveness of extraction process.
 
+* Easy to write mapping rules because of intuitive structure of domain_settings.py ("table's header":"ontology property").
+
 * Both modules produces **log** files that contain info regarding exploring and extracting domains selected by user. You can see each operation for each resource involved.
 
 * **domain_settings.py** allows you to analyze any domains in several languages.
