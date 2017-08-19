@@ -10,6 +10,25 @@ I have built two modules that can be summarized in this way:
 * `pyDomainExplorer`: this module has the purpose to surf over resources of domain chosen by user (single resource, dbpedia mapping class or a SPARQL where) and it collect every section and table met during its work. Then it print in output a file (default called `domain_settings.py`) that contains all sections ( that are grouped to simplify user's work) and table's headers. When you open this file you can see that each section has its own dictionary that has to be filled. You can observe that some fields are already full. This means that `pyDomainExplorer` has found that header in `pyTableExtractor` dictionary or there is a dbpedia property that has same name. After you have written mapping rules that you need, you can start `pyTableExtractor` (that doesn't need any parameters).
 * `pyTableExtractor`: this module takes parameters (like chapter or verbose) from `domain_settings.py`. Then it reads all rules defined by user and update its own dictionary. After that it pick up resources analyzed in `pyDomainExplorer` and extract all tables from wikipedia pages. With a simple research over dictionary of mapping rules it can create RDF triples: firstly it creates a bridge between actual resource and table rows (in this point I'm using `sectionProperty` of `domain_settings`) and secondly it map all row's data with respective table's row.
 
+
+## Table Extractor feature
+* It checks parameters given by user in order to make a correct exploration and extraction of domain. (For example I verify if mapping class wrote by user is in DBpedia or not).
+
+* The lists of resources involved in your extractions are stored, to help user understand if the scope targeted has been correctly hit.
+
+* In **domain_settings.py** there are a lot of comments to help user in filling all required fields so that obtain an higher effectiveness of extraction process.
+
+* Both modules produces **log** files that contain info regarding exploring and extracting domains selected by user. You can see each operation for each resource involved.
+
+* **domain_settings.py** allows you to analyze any domains in several languages.
+
+* At the end of each log file, there is a statistic part that explain how exploration and extraction has gone well over domain.
+
+* Possible to customize scripts on your necessity through **settings.py**. For example you can activate or not the filter on table's data, you can also disable check over properties written by user.
+
+* Use verbose parameters to change output by pyDomainExplorer to fit it to your work. (I recommend to use verbose = 2 and Notepad++ to fill `domain_settings.py`).
+
+
 ## Example of result
 
 ### Basketball domain - English
@@ -75,10 +94,6 @@ Percentage of mapping effectiveness  : 1.000
     ns1:team <http://dbpedia.org/resource/Boston> ;
     ns1:threePoints "0.427"^^xsd:float .
 ```
-
-## Table Extractor feature
-
-
 
 ## Future development
 In my opinion there are only two points of project that can be improved:
