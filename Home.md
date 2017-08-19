@@ -99,9 +99,11 @@ Percentage of mapping effectiveness  : 1.000
 ```
 ## Small digression on searching mapping rules
 I think that is worth to explain how `Mapper class` searching for mapping rules. In my work, you can observe two types of rule for table's headers: one is `"header":"property"` and the other is `"section name + _ + header":"property"`. 
-When `Mapper` analyze an header, it firstly search on dictionary a key named as _section name + _ + header_. If it doesn't find a key like this, it will research for only _header_ string.
+When `Mapper` analyze an header, it firstly search on dictionary a key named as _section name + _ + header_. If it doesn't find a key like that, it will research for only _header_ string.
 In this way, if user hasn't defined a strict rule (_section name + _ + header_), I will search for a less strict rule (only _header_) that could be defined previously in another exploration or extraction.
-This different rules (strict and less strict) are defined depending on verbose parameters.
+
+These different rules (strict and less strict) are defined depending on verbose parameters.
+
 Verbose equal to 1 will define only strict rules, while verbose at 2 will write less strict rules.
 
 ## Future development
