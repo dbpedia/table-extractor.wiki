@@ -96,6 +96,8 @@ Percentage of mapping effectiveness  : 1.000
     ns1:team <http://dbpedia.org/resource/Boston> ;
     ns1:threePoints "0.427"^^xsd:float .
 ```
+## Small digression on searching mapping rules
+
 
 ## Future development
 In my opinion there are only two points of project that can be improved:
