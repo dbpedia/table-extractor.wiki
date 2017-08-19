@@ -68,7 +68,8 @@ Total # of triples serialized : 6322
 Percentage of mapping effectiveness  : 1.000
 ```
 
-**Note** that effectiveness of project mostly depends on how many properties are written in `domain_settings.py` file.
+**Note** that effectiveness of project mostly depends on how many properties are written in `domain_settings.py` file
+(Effectiveness is calculated as ratio between _data cells extracted that needs to be mapped_ and _table's cells triples serialized_).
 
 #### Example of reification
 ```
