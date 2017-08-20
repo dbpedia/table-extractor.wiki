@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**20/08/2017**] Final days before last evaluation: I'm making a lot of tests and I have added comments to code. I will continue like this until last day.
+
 [**18/08/2017**] These days I have spent a lot of time on a method that has to detect if a table's row is a summary of previous ones. Since that tables in wikipedia are very different from each others, my filter maybe can't work well in several domains. For this reason I have added a new option in settings file that allows user to disable this filter.
 However it works in this way: for each row, I calculate sum and mean of previous values in same column. If I find two cells that has this property, I analyze their row. In this row I search if cells has values that change radically compared to previous row. If it goes like this, I will delete that row.
 
