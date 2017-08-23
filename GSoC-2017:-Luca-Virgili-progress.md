@@ -7,6 +7,11 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**22/08/2017**] I thought to a misunderstanding that could be in this project: a section and a header that have same name. In order to delete this possible problem (even if I think that is really rare) I have added a prefix for section (_SECTION_) in dictionary so that you can distinguish between a rule that is used for an header and another one that is related to a section.
+
+**Example**: In `pyTableExtractor` dictionary you will observe something like this: 
+a line `SECTION_Playoff:playoffMatch` related to playoff's section, while a header named as playoff will be `Playoff:playoffHeader`.
+
 [**20/08/2017**] Final days before last evaluation: I'm making a lot of tests and I have added comments to code. I will continue like this until last day.
 
 [**18/08/2017**] These days I have spent a lot of time on a method that has to detect if a table's row is a summary of previous ones. Since that tables in wikipedia are very different from each others, my filter maybe can't work well in several domains. For this reason I have added a new option in settings file that allows user to disable this filter.
