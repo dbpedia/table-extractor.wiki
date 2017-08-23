@@ -8,7 +8,7 @@ To reach this objective, I need a help from user in order to know all `mapping r
 (Remember that `mapping rule` stands for an association between a table's header and a dbpedia ontology property).
 I have built two modules that can be summarized in this way:
 * `pyDomainExplorer`: this module has the purpose to surf over resources of domain chosen by user (single resource, dbpedia mapping class or a SPARQL where) and it collect every section and table met during its work. Then it print in output a file (default called `domain_settings.py`) that contains all sections ( that are grouped to simplify user's work) and table's headers. When you open this file you can see that each section has its own dictionary that has to be filled. You can observe that some fields are already full. This means that `pyDomainExplorer` has found that header in `pyTableExtractor` dictionary or there is a dbpedia property that has same name. After you have written mapping rules that you need, you can start `pyTableExtractor` (that doesn't need any parameters).
-* `pyTableExtractor`: this module takes parameters (like chapter or verbose) from `domain_settings.py`. Then it reads all rules defined by user and update its own dictionary. After that it pick up resources analyzed in `pyDomainExplorer` and extract all tables from wikipedia pages. With a simple research over dictionary of mapping rules it can create RDF triples: firstly it creates a bridge between actual resource and table rows (in this point I'm using `sectionProperty` of `domain_settings`) and secondly it map all row's data with respective table's row.
+* `pyTableExtractor`: this module takes parameters (like chapter or output organization value) from `domain_settings.py`. Then it reads all rules defined by user and update its own dictionary. After that it pick up resources analyzed in `pyDomainExplorer` and extract all tables from wikipedia pages. With a simple research over dictionary of mapping rules it can create RDF triples: firstly it creates a bridge between actual resource and table rows (in this point I'm using `sectionProperty` of `domain_settings`) and secondly it map all row's data with respective table's row.
 
 
 ## Table Extractor feature
@@ -28,7 +28,7 @@ I have built two modules that can be summarized in this way:
 
 * Possible to customize scripts on your necessity through **settings.py**. For example you can activate or not the filter on table's data, you can also disable check over properties written by user.
 
-* Use verbose parameters to change output by pyDomainExplorer to fit it to your work. (I recommend to use verbose = 2 and Notepad++ to fill `domain_settings.py`).
+* Use output organization parameter to change output by pyDomainExplorer to fit it to your work. (I recommend to use output= 2 and Notepad++ to fill `domain_settings.py`).
 
 
 ## Example of result
@@ -102,9 +102,9 @@ I think that is worth to explain how `Mapper class` searching for mapping rules.
 When `Mapper` analyze an header, it firstly search on dictionary a key named as _section name + _ + header_. If it doesn't find a key like that, it will research for only _header_ string.
 In this way, if user hasn't defined a strict rule (_section name + _ + header_), I will search for a less strict rule (only _header_) that could be defined previously in another exploration or extraction.
 
-These different rules (strict and less strict) are defined depending on verbose parameters.
+These different rules (strict and less strict) are defined depending on output organization parameter.
 
-Verbose equal to 1 will define only strict rules, while verbose at 2 will write less strict rules.
+`-o` equal to 1 will define only strict rules, while `-o` equal to 2 will write less strict rules.
 
 ## Future development
 In my opinion there are only two points of project that can be improved:
