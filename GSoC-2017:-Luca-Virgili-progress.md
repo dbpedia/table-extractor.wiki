@@ -7,6 +7,11 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**23/08/2017**] I contacted my mentors and I have corrected some aspects of project:
+* I have changed the README, to make it more readable and to help user on the usage of this project.
+* Changed `verbose` to `output organization` to understand better what this parameter represents.
+Now I will fix some bugs that mentors reported to me.
+
 [**22/08/2017**] I thought to a misunderstanding that could be in this project: a section and a header that have same name. In order to delete this possible problem (even if I think that is really rare) I have added a prefix for section (_SECTION_) in dictionary so that you can distinguish between a rule that is used for an header and another one that is related to a section.
 
 **Example**: In `pyTableExtractor` dictionary you will observe something like this: 
