@@ -37,4 +37,4 @@ Here you can read a brief for each folder and class, so that you can go deeper i
 
 **Selector** A class used to gather a list of resources calling a SPARQL dbpedia endpoint of chapter selected. It then serialize the list in a .txt file so you can keep trace of which set of resources has been found.   
 
-**WriteSettingsFile** Class built to print file `domain_settings.py` that will contains information about research made by user (resource file, verbose, chapter and more over) and all table's headers found. These headers can be empty (so there isn't any properties previously defined) or can contains 
+**WriteSettingsFile** Class built to print file `domain_settings.py` that will contains information about research made by user (resource file, output organization value, chapter and more over) and all table's headers found. These headers can be empty (so there isn't any properties previously defined) or can contains 
