@@ -12,11 +12,11 @@ I have built two modules that can be summarized in this way:
 
 
 ## Table Extractor feature
-* It checks parameters given by user in order to make a correct exploration and extraction of domain. (For example I verify if mapping class wrote by user is in DBpedia or not).
+* It checks parameters given by user in order to make a correct exploration and extraction of domain (For example I verify if mapping class wrote by user is in DBpedia or not).
 
-* The lists of resources involved in your extractions are stored, to help user understand if the scope targeted has been correctly hit.
+* The lists of resources involved in your extractions are stored to help user to understand if the scope targeted has been correctly hit.
 
-* In **domain_settings.py** there are a lot of comments to help user in filling all required fields so that obtain an higher effectiveness of extraction process.
+* In **domain_settings.py** there are a lot of comments to help in filling all required fields so that obtain an higher effectiveness of extraction process.
 
 * Easy to write mapping rules because of intuitive structure of domain_settings.py ("table's header":"ontology property"). You have also wikipedia example page where it was found a particular section.
 
@@ -110,6 +110,8 @@ These different rules (strict and less strict) are defined depending on output f
 In my opinion there are two points of project that can be improved:
 * **Facilitate user in his work**: I have already added comments, progress bars, a search on dbpedia ontology properties, but maybe there are other ways to help user in filling `domain_settings.py` file.
 * **Html Table Parser**: I think that the actual parser (firstly implemented by Simone, then improved a bit by me) is really performing, but as in all parsers, it can be improved. For example it could filtering tables that are used as legend instead of giving errors (many E2  errors depend on this aspect).
+
+**Note on languages**: Obviously my project works on languages that use latin alphabet. Greek and russian for example is not supported. If you need extracting data in those languages, you have to add them in my scripts.
 
 ## Progress
 If you want to read all steps done in this two years project, take a look to:
