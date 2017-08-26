@@ -3,7 +3,7 @@
 Wikipedia is full of data hidden in tables. The aim of this project is to explore the possibilities of exploiting all the data represented with the appearance of tables in Wiki pages, in order to populate the different chapters of DBpedia through new data of interest. The Table Extractor has to be the engine of this data “revolution”: it would achieve the final purpose of extracting the semi structured data from all those tables now scattered in most of the Wiki pages.
 
 ## Idea behind table extractor
-As said previously, Wikipedia is full of data hidden in tables, so we need a general software that can run over different domains and languages. That's the target of the project of this year.
+As said previously, Wikipedia is full of data hidden in tables, so we need a general software that can run over different domains and languages. That's the target of the project of this year (With _domain_ we means a set of resource, that can range from basketball players to tv series).
 To reach this objective, I need a help from user in order to know all `mapping rules` that are defined in a particular domain.
 (Remember that `mapping rule` stands for an association between a table's header and a dbpedia ontology property).
 I have built two modules that can be summarized in this way:
@@ -107,7 +107,7 @@ These different rules (strict and less strict) are defined depending on output f
 `-f` equal to 1 will define only strict rules, while `-f` equal to 2 will write less strict rules.
 
 ## Future development
-In my opinion there are only two points of project that can be improved:
+In my opinion there are two points of project that can be improved:
 * **Facilitate user in his work**: I have already added comments, progress bars, a search on dbpedia ontology properties, but maybe there are other ways to help user in filling `domain_settings.py` file.
 * **Html Table Parser**: I think that the actual parser (firstly implemented by Simone, then improved a bit by me) is really performing, but as in all parsers, it can be improved. For example it could filtering tables that are used as legend instead of giving errors (many E2  errors depend on this aspect).
 
