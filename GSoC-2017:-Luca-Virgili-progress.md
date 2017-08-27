@@ -7,6 +7,8 @@
 * DBpedia support page: https://dbpedia.atlassian.net/wiki/questions
 
 # Project Progress
+[**25/08/2017**] Few days to last evaluation and I'm making a lot of tests on my project. I'm also waiting for mentors response on my work's aspects.
+
 [**23/08/2017**] I contacted my mentors and I have corrected some aspects of project:
 * I have changed the README, to make it more readable and to help user on the usage of this project.
 * Changed `verbose` to `output format` to understand better what this parameter represents.
